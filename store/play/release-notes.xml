@@ -1,203 +1,143 @@
 # Google Play — release notes (max 500 chars per locale)
 # Paste into Play Console → Release → Release notes
-# Version 1.3.0 (versionCode 14) — update, not a first release
+# Version 1.3.1 (versionCode 15) — update, not a first release
 
 <en-US>
-• Portfolio with profit/loss and trip budgets
-• Hidden-cost check for exchange offers and a Quick Settings tile
-• History: where today's rate stands, SMA 50/200, CSV export
-• Alerts with percent change, quiet hours and history; voice input
-• Past-date conversion, saved pairs, morning digest, top movers, cross rates
-• Gold by purity, widget trends, backup and restore
-• Anonymous usage statistics are now optional (off by default)
+• Daily change is now correct all day (it showed 0% in the evening) in Statistics, Rates, the widget and alerts
+• Statistics: choose currencies with Save and Cancel; removing a currency always works
+• Rate the app inside the app via Google Play, without repeated pop-ups
+• Clearer metal prices and portfolio unit prices
 </en-US>
 
 <de-DE>
-• Portfolio mit Gewinn/Verlust und Reisebudgets
-• Prüfung versteckter Kosten bei Wechselangeboten und Schnelleinstellungs-Kachel
-• Verlauf: Stand des heutigen Kurses, SMA 50/200, CSV-Export
-• Alarme mit prozentualer Änderung, Ruhezeiten und Verlauf; Spracheingabe
-• Umrechnung zu früherem Datum, gespeicherte Paare, Morgenübersicht, Gewinner/Verlierer, Kreuzkurse
-• Gold nach Reinheit, Widget-Trends, Sichern und Wiederherstellen
-• Anonyme Nutzungsstatistik ist jetzt optional (standardmäßig aus)
+• Die Tagesänderung stimmt jetzt den ganzen Tag (abends wurde 0 % angezeigt) – in Statistik, Kursen, Widget und Alarmen
+• Statistik: Währungen mit Speichern und Abbrechen auswählen; Entfernen funktioniert immer
+• App direkt in der App über Google Play bewerten, ohne wiederholte Hinweise
+• Übersichtlichere Metallpreise und Stückpreise im Portfolio
 </de-DE>
 
 <tr-TR>
-• Kar/zarar takibi yapan portföy ve seyahat bütçeleri
-• Döviz tekliflerinde gizli maliyet kontrolü ve Hızlı Ayarlar kutucuğu
-• Geçmiş: bugünkü kurun konumu, SMA 50/200, CSV dışa aktarma
-• Yüzde değişim, sessiz saat ve geçmişli alarmlar; sesli giriş
-• Geçmiş tarihte çeviri, kayıtlı çiftler, sabah özeti, en çok değişenler, çapraz kurlar
-• Ayara göre altın, widget'ta eğilimler, yedekleme ve geri yükleme
-• Anonim kullanım istatistikleri artık isteğe bağlı (varsayılan kapalı)
+• Günlük değişim artık gün boyu doğru (akşamları %0 görünüyordu): İstatistik, Kurlar, widget ve alarmlar
+• İstatistik: para birimleri Kaydet ve İptal ile seçiliyor; silme her zaman çalışıyor
+• Uygulamayı Google Play üzerinden uygulama içinde değerlendirin; tekrarlayan uyarılar kaldırıldı
+• Metal fiyatları ve portföy birim fiyatları daha anlaşılır
 </tr-TR>
 
 <fr-FR>
-• Portefeuille avec gains/pertes et budgets de voyage
-• Contrôle des coûts cachés du change et tuile Réglages rapides
-• Historique : position du cours du jour, SMA 50/200, export CSV
-• Alertes en %, heures calmes et historique ; saisie vocale
-• Conversion à date passée, paires enregistrées, résumé matinal, cours croisés
-• Or selon la pureté, tendances du widget, sauvegarde et restauration
-• Les statistiques d'utilisation anonymes sont désormais facultatives (désactivées par défaut)
+• La variation du jour est désormais correcte toute la journée (0 % le soir) : Statistiques, Cours, widget et alertes
+• Statistiques : choisissez les devises avec Enregistrer et Annuler ; la suppression fonctionne toujours
+• Notez l’application directement via Google Play, sans rappels répétés
+• Prix des métaux et prix unitaires du portefeuille plus lisibles
 </fr-FR>
 
 <es-ES>
-• Cartera con ganancias/pérdidas y presupuestos de viaje
-• Control de costes ocultos del cambio y icono de Ajustes rápidos
-• Historial: posición del tipo de hoy, SMA 50/200, exportación CSV
-• Alertas con cambio porcentual, horas de silencio e historial; entrada por voz
-• Conversión a fecha pasada, pares guardados, resumen matinal, tipos cruzados
-• Oro por pureza, tendencias en el widget, copia y restauración
-• Las estadísticas de uso anónimas ahora son opcionales (desactivadas por defecto)
+• El cambio diario ya es correcto todo el día (por la noche mostraba 0 %) en Estadísticas, Tipos, el widget y las alertas
+• Estadísticas: elige divisas con Guardar y Cancelar; eliminar una divisa siempre funciona
+• Valora la app dentro de ella con Google Play, sin avisos repetidos
+• Precios de metales y precios unitarios de la cartera más claros
 </es-ES>
 
 <it-IT>
-• Portafoglio con guadagni/perdite e budget di viaggio
-• Controllo costi nascosti del cambio e riquadro Impostazioni rapide
-• Cronologia: posizione del cambio di oggi, SMA 50/200, esportazione CSV
-• Avvisi con variazione percentuale, ore silenziose e cronologia; input vocale
-• Conversione a data passata, coppie salvate, riepilogo mattutino, cambi incrociati
-• Oro per purezza, tendenze nel widget, backup e ripristino
-• Statistiche d'uso anonime ora facoltative (disattivate di default)
+• La variazione giornaliera ora è corretta tutto il giorno (la sera mostrava 0%) in Statistiche, Cambi, widget e avvisi
+• Statistiche: scegli le valute con Salva e Annulla; la rimozione funziona sempre
+• Valuta l’app direttamente con Google Play, senza richieste ripetute
+• Prezzi dei metalli e prezzi unitari del portafoglio più chiari
 </it-IT>
 
 <pt-BR>
-• Carteira com ganhos/perdas e orçamentos de viagem
-• Verificação de custos ocultos do câmbio e bloco de Configurações rápidas
-• Histórico: posição da cotação de hoje, SMA 50/200, exportação CSV
-• Alertas com variação percentual, horário silencioso e histórico; entrada por voz
-• Conversão em data passada, pares salvos, resumo matinal, câmbio cruzado
-• Ouro por pureza, tendências no widget, backup e restauração
-• As estatísticas de uso anônimas agora são opcionais (desativadas por padrão)
+• A variação diária agora está correta o dia todo (à noite mostrava 0%) em Estatísticas, Câmbio, widget e alertas
+• Estatísticas: escolha moedas com Salvar e Cancelar; remover uma moeda sempre funciona
+• Avalie o app dentro dele pelo Google Play, sem avisos repetidos
+• Preços de metais e preços unitários da carteira mais claros
 </pt-BR>
 
 <ru-RU>
-• Портфель с прибылью/убытком и бюджеты поездок
-• Проверка скрытых комиссий в предложениях обмена и плитка быстрых настроек
-• История: положение сегодняшнего курса, SMA 50/200, экспорт в CSV
-• Оповещения с изменением в %, тихими часами и историей; голосовой ввод
-• Конвертация на прошлую дату, сохранённые пары, утренняя сводка, лидеры изменений, кросс-курсы
-• Золото по пробе, тренды в виджете, резервное копирование
-• Анонимная статистика теперь необязательна (по умолчанию выключена)
+• Дневное изменение теперь верно весь день (вечером показывало 0 %) — в статистике, курсах, виджете и оповещениях
+• Статистика: выбор валют с кнопками «Сохранить» и «Отмена»; удаление работает всегда
+• Оцените приложение прямо в нём через Google Play, без повторяющихся напоминаний
+• Более понятные цены металлов и цены за единицу в портфеле
 </ru-RU>
 
 <pl-PL>
-• Portfel z zyskiem/stratą i budżety podróży
-• Sprawdzanie ukrytych kosztów ofert wymiany i kafelek szybkich ustawień
-• Historia: położenie dzisiejszego kursu, SMA 50/200, eksport CSV
-• Alerty ze zmianą procentową, godzinami ciszy i historią; wprowadzanie głosowe
-• Przeliczanie na dzień z przeszłości, zapisane pary, poranne podsumowanie, kursy krzyżowe
-• Złoto według próby, trendy w widżecie, kopia zapasowa
-• Anonimowe statystyki użycia są teraz opcjonalne (domyślnie wyłączone)
+• Zmiana dzienna jest teraz poprawna przez cały dzień (wieczorem pokazywała 0%) w Statystykach, Kursach, widżecie i alertach
+• Statystyki: wybór walut z przyciskami Zapisz i Anuluj; usuwanie zawsze działa
+• Oceń aplikację bezpośrednio przez Google Play, bez powtarzających się próśb
+• Czytelniejsze ceny metali i ceny jednostkowe w portfelu
 </pl-PL>
 
 <ja-JP>
-• 損益を表示するポートフォリオと旅行予算
-• 両替オファーの隠れたコスト確認とクイック設定タイル
-• 履歴：今日のレートの位置、SMA 50/200、CSV出力
-• 変動率・サイレント時間・履歴付きの通知、音声入力
-• 過去の日付での換算、保存した通貨ペア、毎朝の要約、変動率上位、クロスレート
-• 純度別の金、ウィジェットの推移、バックアップと復元
-• 匿名の利用統計は任意になりました（初期設定はオフ）
+• 前日比が一日中正しく表示されるようになりました（夜は0%になっていました）：統計、レート、ウィジェット、通知
+• 統計：保存とキャンセルで通貨を選択。通貨の削除も確実に動作
+• Google Playでアプリ内から評価可能に。繰り返しの表示を廃止
+• 金属価格とポートフォリオの単価を見やすく表示
 </ja-JP>
 
 <ko-KR>
-• 손익을 보여 주는 포트폴리오와 여행 예산
-• 환전 제안의 숨은 비용 확인과 빠른 설정 타일
-• 기록: 오늘 환율의 위치, SMA 50/200, CSV 내보내기
-• 변동률·방해 금지 시간·기록을 지원하는 알림, 음성 입력
-• 과거 날짜 환산, 저장한 통화쌍, 아침 요약, 변동률 상위, 교차 환율
-• 순도별 금, 위젯 추세, 백업 및 복원
-• 익명 사용 통계는 이제 선택 사항입니다(기본값 꺼짐)
+• 일일 변동이 이제 하루 종일 정확합니다(저녁에 0%로 표시되던 문제): 통계, 환율, 위젯, 알림
+• 통계: 저장과 취소로 통화 선택, 통화 삭제가 항상 작동
+• Google Play로 앱 안에서 바로 평가, 반복 알림 제거
+• 금속 시세와 포트폴리오 단가를 더 명확하게 표시
 </ko-KR>
 
 <zh-CN>
-• 带盈亏的投资组合和旅行预算
-• 兑换报价隐性成本检查和快捷设置图块
-• 历史：今日汇率所处位置、SMA 50/200、CSV 导出
-• 提醒支持涨跌幅、免打扰时段和记录；语音输入
-• 按过去日期换算、保存货币对、早间摘要、涨跌榜、交叉汇率
-• 按成色计价的黄金、小部件趋势、备份与恢复
-• 匿名使用统计现为可选（默认关闭）
+• 当日涨跌幅现在全天准确（之前晚上显示为 0%）：统计、汇率、小部件和提醒
+• 统计：通过保存和取消选择货币；删除货币始终有效
+• 通过 Google Play 在应用内直接评分，不再重复弹窗
+• 金属价格和投资组合单价显示更清晰
 </zh-CN>
 
 <hi-IN>
-• लाभ/हानि वाला पोर्टफ़ोलियो और यात्रा बजट
-• एक्सचेंज ऑफ़र में छिपी लागत की जाँच और क्विक सेटिंग्स टाइल
-• इतिहास: आज की दर की स्थिति, SMA 50/200, CSV निर्यात
-• प्रतिशत बदलाव, शांत समय और इतिहास वाले अलर्ट; आवाज़ से इनपुट
-• पिछली तारीख पर रूपांतरण, सहेजी जोड़ियाँ, सुबह का सारांश, सबसे ज़्यादा बदलाव, क्रॉस रेट
-• कैरेट के अनुसार सोना, विजेट में रुझान, बैकअप और रीस्टोर
-• गुमनाम उपयोग आँकड़े अब वैकल्पिक हैं (डिफ़ॉल्ट रूप से बंद)
+• दैनिक बदलाव अब पूरे दिन सही है (शाम को 0% दिखता था): आँकड़े, दरें, विजेट और अलर्ट
+• आँकड़े: सहेजें और रद्द करें से मुद्राएँ चुनें; मुद्रा हटाना हमेशा काम करता है
+• Google Play से ऐप के अंदर ही रेटिंग दें, बार-बार पूछना बंद
+• धातुओं के भाव और पोर्टफ़ोलियो की इकाई कीमतें अधिक स्पष्ट
 </hi-IN>
 
 <bn-BD>
-• লাভ/ক্ষতিসহ পোর্টফোলিও ও ভ্রমণ বাজেট
-• মুদ্রা বিনিময় অফারে লুকানো খরচ যাচাই ও কুইক সেটিংস টাইল
-• ইতিহাস: আজকের হারের অবস্থান, SMA 50/200, CSV এক্সপোর্ট
-• শতাংশ পরিবর্তন, নীরব সময় ও ইতিহাসসহ সতর্কতা; ভয়েস ইনপুট
-• অতীত তারিখে রূপান্তর, সংরক্ষিত জোড়া, সকালের সারসংক্ষেপ, সবচেয়ে বেশি পরিবর্তন, ক্রস রেট
-• ক্যারেট অনুযায়ী সোনা, উইজেটে প্রবণতা, ব্যাকআপ ও রিস্টোর
-• বেনামি ব্যবহারের পরিসংখ্যান এখন ঐচ্ছিক (ডিফল্টভাবে বন্ধ)
+• দৈনিক পরিবর্তন এখন সারাদিন সঠিক (সন্ধ্যায় 0% দেখাত): পরিসংখ্যান, হার, উইজেট ও সতর্কতা
+• পরিসংখ্যান: সংরক্ষণ ও বাতিল দিয়ে মুদ্রা বেছে নিন; মুদ্রা মুছে ফেলা সবসময় কাজ করে
+• Google Play-এর মাধ্যমে অ্যাপের ভেতরেই রেটিং দিন, বারবার অনুরোধ নেই
+• ধাতুর দাম ও পোর্টফোলিওর একক মূল্য আরও স্পষ্ট
 </bn-BD>
 
 <ar>
-• محفظة بالأرباح والخسائر وميزانيات الرحلات
-• فحص التكاليف الخفية في عروض الصرف وبلاطة الإعدادات السريعة
-• السجل: موقع سعر اليوم وSMA 50/200 وتصدير CSV
-• تنبيهات بنسبة التغيّر وأوقات الهدوء والسجل؛ إدخال صوتي
-• تحويل بتاريخ سابق وأزواج محفوظة وملخص صباحي وأكبر التغيّرات وأسعار متقاطعة
-• الذهب حسب العيار واتجاهات الأداة ونسخ احتياطي واستعادة
-• إحصاءات الاستخدام المجهولة أصبحت اختيارية (متوقفة افتراضيًا)
+• التغيّر اليومي أصبح صحيحًا طوال اليوم (كان يظهر 0% مساءً) في الإحصاءات والأسعار والأداة والتنبيهات
+• الإحصاءات: اختر العملات مع الحفظ والإلغاء؛ إزالة العملة تعمل دائمًا
+• قيّم التطبيق من داخله عبر Google Play دون نوافذ متكررة
+• أسعار المعادن وأسعار الوحدة في المحفظة أوضح
 </ar>
 
 <th>
-• พอร์ตโฟลิโอแสดงกำไร/ขาดทุนและงบประมาณทริป
-• ตรวจต้นทุนแอบแฝงของข้อเสนอแลกเงินและไทล์การตั้งค่าด่วน
-• ประวัติ: ตำแหน่งอัตราวันนี้ SMA 50/200 และส่งออก CSV
-• แจ้งเตือนตามเปอร์เซ็นต์ ช่วงเงียบ และประวัติ; ป้อนด้วยเสียง
-• แปลงตามวันที่ย้อนหลัง คู่ที่บันทึก สรุปตอนเช้า ผู้เปลี่ยนแปลงมากสุด อัตราไขว้
-• ทองคำตามความบริสุทธิ์ แนวโน้มในวิดเจ็ต สำรองและกู้คืน
-• สถิติการใช้งานแบบไม่ระบุตัวตนตอนนี้เป็นตัวเลือก (ปิดไว้เป็นค่าเริ่มต้น)
+• การเปลี่ยนแปลงรายวันถูกต้องตลอดทั้งวันแล้ว (เดิมตอนเย็นแสดง 0%) ในสถิติ อัตรา วิดเจ็ต และการแจ้งเตือน
+• สถิติ: เลือกสกุลเงินด้วยปุ่มบันทึกและยกเลิก การลบสกุลเงินใช้งานได้เสมอ
+• ให้คะแนนแอปได้ในแอปผ่าน Google Play โดยไม่มีการถามซ้ำ
+• ราคาโลหะและราคาต่อหน่วยในพอร์ตโฟลิโอชัดเจนขึ้น
 </th>
 
 <uk>
-• Портфель із прибутком/збитком і бюджети поїздок
-• Перевірка прихованих комісій в пропозиціях обміну та плитка швидких налаштувань
-• Історія: положення сьогоднішнього курсу, SMA 50/200, експорт у CSV
-• Сповіщення зі зміною у %, тихими годинами та історією; голосовий ввід
-• Конвертація на минулу дату, збережені пари, ранкове зведення, лідери змін, крос-курси
-• Золото за пробою, тренди у віджеті, резервне копіювання
-• Анонімна статистика тепер необов'язкова (за замовчуванням вимкнена)
+• Денна зміна тепер правильна протягом усього дня (увечері показувала 0 %) — у статистиці, курсах, віджеті й сповіщеннях
+• Статистика: вибір валют із кнопками «Зберегти» та «Скасувати»; видалення працює завжди
+• Оцініть застосунок прямо в ньому через Google Play, без повторних нагадувань
+• Зрозуміліші ціни металів і ціни за одиницю в портфелі
 </uk>
 
 <ur>
-• منافع/نقصان والا پورٹ فولیو اور سفری بجٹ
-• ایکسچینج آفرز میں چھپی لاگت کی جانچ اور کوئیک سیٹنگز ٹائل
-• تاریخ: آج کے ریٹ کی پوزیشن، SMA 50/200، CSV ایکسپورٹ
-• فیصد تبدیلی، خاموش اوقات اور ہسٹری والے الرٹس؛ آواز سے اندراج
-• پرانی تاریخ پر تبدیلی، محفوظ جوڑیاں، صبح کا خلاصہ، سب سے زیادہ تبدیلی، کراس ریٹ
-• عیار کے مطابق سونا، ویجٹ میں رجحان، بیک اپ اور بحالی
-• گمنام استعمال کے اعداد و شمار اب اختیاری ہیں (بطورِ ڈیفالٹ بند)
+• روزانہ تبدیلی اب پورا دن درست ہے (شام کو 0% دکھاتی تھی): شماریات، ریٹس، ویجٹ اور الرٹس
+• شماریات: محفوظ کریں اور منسوخ کریں سے کرنسیاں منتخب کریں؛ کرنسی ہٹانا ہمیشہ کام کرتا ہے
+• Google Play کے ذریعے ایپ کے اندر ہی ریٹنگ دیں، بار بار پوچھنا ختم
+• دھاتوں کی قیمتیں اور پورٹ فولیو کی فی یونٹ قیمتیں زیادہ واضح
 </ur>
 
 <vi>
-• Danh mục đầu tư có lãi/lỗ và ngân sách chuyến đi
-• Kiểm tra chi phí ẩn của đề nghị đổi tiền và ô Cài đặt nhanh
-• Lịch sử: vị trí tỷ giá hôm nay, SMA 50/200, xuất CSV
-• Cảnh báo theo % thay đổi, giờ yên tĩnh và lịch sử; nhập bằng giọng nói
-• Quy đổi theo ngày quá khứ, cặp đã lưu, tóm tắt buổi sáng, biến động mạnh nhất, tỷ giá chéo
-• Vàng theo độ tinh khiết, xu hướng trong tiện ích, sao lưu và khôi phục
-• Thống kê sử dụng ẩn danh nay là tùy chọn (mặc định tắt)
+• Thay đổi trong ngày nay chính xác suốt cả ngày (buổi tối từng hiện 0%) ở Thống kê, Tỷ giá, tiện ích và cảnh báo
+• Thống kê: chọn tiền tệ bằng Lưu và Hủy; xóa tiền tệ luôn hoạt động
+• Đánh giá ứng dụng ngay trong ứng dụng qua Google Play, không còn hỏi lặp lại
+• Giá kim loại và đơn giá trong danh mục đầu tư rõ ràng hơn
 </vi>
 
 <id>
-• Portofolio dengan untung/rugi dan anggaran perjalanan
-• Cek biaya tersembunyi pada penawaran tukar uang dan ubin Pengaturan Cepat
-• Riwayat: posisi kurs hari ini, SMA 50/200, ekspor CSV
-• Peringatan dengan perubahan persen, jam tenang, dan riwayat; input suara
-• Konversi tanggal lampau, pasangan tersimpan, ringkasan pagi, pergerakan terbesar, kurs silang
-• Emas menurut kadar, tren di widget, cadangan dan pemulihan
-• Statistik penggunaan anonim kini opsional (mati secara default)
+• Perubahan harian kini benar sepanjang hari (malam hari menampilkan 0%) di Statistik, Kurs, widget, dan peringatan
+• Statistik: pilih mata uang dengan Simpan dan Batal; menghapus mata uang selalu berhasil
+• Beri nilai aplikasi langsung lewat Google Play, tanpa permintaan berulang
+• Harga logam dan harga per unit portofolio lebih jelas
 </id>

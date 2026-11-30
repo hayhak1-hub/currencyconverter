@@ -37,6 +37,7 @@ import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
 import com.hayhak.currencyconverter.MainActivity
 import com.hayhak.currencyconverter.domain.model.getFlagEmoji
+import com.hayhak.currencyconverter.domain.model.previousDayCutoff
 import com.hayhak.currencyconverter.domain.model.quotePerUnit
 import java.util.concurrent.TimeUnit
 import com.hayhak.currencyconverter.domain.repository.ExchangeRateRepository
@@ -74,7 +75,8 @@ class CurrencyWidget : GlanceAppWidget() {
 
         val appWidgetId = GlanceAppWidgetManager(context).getAppWidgetId(id)
         val yesterday = runCatching {
-            repository.getRatesBefore("USD", System.currentTimeMillis() - TimeUnit.HOURS.toMillis(20))?.rates
+            val latest = repository.getLastUpdateTime("USD") ?: System.currentTimeMillis()
+            repository.getRatesBefore("USD", previousDayCutoff(latest))?.rates
         }.getOrNull() ?: emptyMap()
         val initial = combine(
             repository.getLatestRates("USD"),

@@ -14,6 +14,8 @@ data class StatisticsUiState(
     val quoteCode: String = "USD",
     val date: String = "",
     val favorites: Set<String> = emptySet(),
+    // Codes that have a rate today; others could be picked but would never show a card.
+    val availableCodes: Set<String> = emptySet(),
     val isLoading: Boolean = true,
     val hasYesterdayData: Boolean = false,
     val error: String? = null

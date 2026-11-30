@@ -1,7 +1,4 @@
-• Portfel z zyskiem/stratą i budżety podróży
-• Sprawdzanie ukrytych kosztów ofert wymiany i kafelek szybkich ustawień
-• Historia: położenie dzisiejszego kursu, SMA 50/200, eksport CSV
-• Alerty ze zmianą procentową, godzinami ciszy i historią; wprowadzanie głosowe
-• Przeliczanie na dzień z przeszłości, zapisane pary, poranne podsumowanie, kursy krzyżowe
-• Złoto według próby, trendy w widżecie, kopia zapasowa
-• Anonimowe statystyki użycia są teraz opcjonalne (domyślnie wyłączone)
+• Zmiana dzienna jest teraz poprawna przez cały dzień (wieczorem pokazywała 0%) w Statystykach, Kursach, widżecie i alertach
+• Statystyki: wybór walut z przyciskami Zapisz i Anuluj; usuwanie zawsze działa
+• Oceń aplikację bezpośrednio przez Google Play, bez powtarzających się próśb
+• Czytelniejsze ceny metali i ceny jednostkowe w portfelu

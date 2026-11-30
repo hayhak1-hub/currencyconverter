@@ -51,6 +51,7 @@ import com.hayhak.currencyconverter.ui.theme.TrendDownDark
 import com.hayhak.currencyconverter.ui.theme.TrendUp
 import com.hayhak.currencyconverter.ui.theme.TrendUpDark
 import com.hayhak.currencyconverter.util.formatMoney
+import com.hayhak.currencyconverter.util.formatUnitPrice
 
 @Composable
 fun PortfolioScreen(viewModel: PortfolioViewModel = hiltViewModel()) {
@@ -184,7 +185,7 @@ private fun HoldingCard(row: HoldingRow, onDelete: () -> Unit) {
                     fontWeight = FontWeight.SemiBold
                 )
                 Text(
-                    "@ ${formatMoney(entry.costPerUnit, entry.costCode)} ${entry.costCode} · $date",
+                    "@ ${formatUnitPrice(entry.costPerUnit, entry.costCode)} ${entry.costCode} · $date",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f)
                 )

@@ -1,7 +1,4 @@
-• Carteira com ganhos/perdas e orçamentos de viagem
-• Verificação de custos ocultos do câmbio e bloco de Configurações rápidas
-• Histórico: posição da cotação de hoje, SMA 50/200, exportação CSV
-• Alertas com variação percentual, horário silencioso e histórico; entrada por voz
-• Conversão em data passada, pares salvos, resumo matinal, câmbio cruzado
-• Ouro por pureza, tendências no widget, backup e restauração
-• As estatísticas de uso anônimas agora são opcionais (desativadas por padrão)
+• A variação diária agora está correta o dia todo (à noite mostrava 0%) em Estatísticas, Câmbio, widget e alertas
+• Estatísticas: escolha moedas com Salvar e Cancelar; remover uma moeda sempre funciona
+• Avalie o app dentro dele pelo Google Play, sem avisos repetidos
+• Preços de metais e preços unitários da carteira mais claros

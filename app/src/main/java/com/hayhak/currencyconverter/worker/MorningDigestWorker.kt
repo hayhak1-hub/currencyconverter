@@ -6,6 +6,7 @@ import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import com.hayhak.currencyconverter.R
 import com.hayhak.currencyconverter.domain.model.BASE_CURRENCY
+import com.hayhak.currencyconverter.domain.model.previousDayCutoff
 import com.hayhak.currencyconverter.domain.model.quotePerUnit
 import com.hayhak.currencyconverter.domain.repository.ExchangeRateRepository
 import com.hayhak.currencyconverter.domain.repository.UserPreferencesRepository
@@ -31,10 +32,11 @@ class MorningDigestWorker @AssistedInject constructor(
         if (isQuietNow(userPrefs.quietHours.first())) return Result.success()
         return try {
             repository.refreshRates(BASE_CURRENCY)
-            val today = repository.getLatestRates(BASE_CURRENCY).first()?.rates ?: return Result.success()
+            val latest = repository.getLatestRates(BASE_CURRENCY).first() ?: return Result.success()
+            val today = latest.rates
             val yesterday = repository.getRatesBefore(
                 BASE_CURRENCY,
-                System.currentTimeMillis() - TimeUnit.HOURS.toMillis(20)
+                previousDayCutoff(latest.timestamp)
             )?.rates
             val savedPairs = userPrefs.savedPairs.first()
             val favoriteOrder = userPrefs.favoriteOrder.first()

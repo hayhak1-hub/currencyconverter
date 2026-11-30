@@ -136,10 +136,6 @@
     <string name="settings_help_desc">Cara menggunakan aplikasi</string>
     <string name="settings_rate_us">Beri nilai kami</string>
     <string name="settings_rate_us_desc">Bagikan ulasan Anda di Google Play</string>
-    <string name="rate_prompt_title">Beri nilai kami</string>
-    <string name="rate_prompt_message">Jika Anda menyukai Currency Converter, penilaian singkat di Google Play sangat membantu.</string>
-    <string name="rate_prompt_ok">OK</string>
-    <string name="rate_prompt_later">Nanti</string>
     <string name="settings_feedback">Hubungi kami</string>
     <string name="settings_feedback_desc">Kirim ide, masalah, atau permintaan lewat email</string>
     <string name="settings_feedback_subject">Masukan Konverter Mata Uang (%1$s)</string>
@@ -174,6 +170,7 @@
     <string name="converter_copied">Hasil disalin ke papan klip</string>
     <string name="history_custom_range">Kustom</string>
     <string name="stats_add_currency">Tambah mata uang</string>
+    <string name="stats_empty">Belum ada mata uang yang dipilih. Ketuk Tambah mata uang untuk memilih.</string>
     <string name="stats_select_currencies">Pilih mata uang</string>
     <string name="converter_as_of">Per %1$s</string>
     <string name="converter_pick_date">Tanggal lampau</string>

@@ -139,10 +139,6 @@
     <string name="settings_help_desc">Jak korzystać z aplikacji</string>
     <string name="settings_rate_us">Oceń nas</string>
     <string name="settings_rate_us_desc">Podziel się opinią w Google Play</string>
-    <string name="rate_prompt_title">Oceń nas</string>
-    <string name="rate_prompt_message">Jeśli podoba Ci się Currency Converter, krótka ocena w Google Play bardzo pomaga.</string>
-    <string name="rate_prompt_ok">OK</string>
-    <string name="rate_prompt_later">Później</string>
     <string name="settings_feedback">Skontaktuj się z nami</string>
     <string name="settings_feedback_desc">Wyślij pomysły, problemy lub prośby e-mailem</string>
     <string name="settings_feedback_subject">Opinia o aplikacji Przelicznik walut (%1$s)</string>
@@ -177,6 +173,7 @@
     <string name="converter_copied">Wynik skopiowano do schowka</string>
     <string name="history_custom_range">Własny</string>
     <string name="stats_add_currency">Dodaj walutę</string>
+    <string name="stats_empty">Nie wybrano walut. Dotknij „Dodaj walutę”, aby je wybrać.</string>
     <string name="stats_select_currencies">Wybierz waluty</string>
     <string name="converter_as_of">Na dzień %1$s</string>
     <string name="converter_pick_date">Data historyczna</string>

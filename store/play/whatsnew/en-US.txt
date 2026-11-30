@@ -1,7 +1,4 @@
-• Portfolio with profit/loss and trip budgets
-• Hidden-cost check for exchange offers and a Quick Settings tile
-• History: where today's rate stands, SMA 50/200, CSV export
-• Alerts with percent change, quiet hours and history; voice input
-• Past-date conversion, saved pairs, morning digest, top movers, cross rates
-• Gold by purity, widget trends, backup and restore
-• Anonymous usage statistics are now optional (off by default)
+• Daily change is now correct all day (it showed 0% in the evening) in Statistics, Rates, the widget and alerts
+• Statistics: choose currencies with Save and Cancel; removing a currency always works
+• Rate the app inside the app via Google Play, without repeated pop-ups
+• Clearer metal prices and portfolio unit prices

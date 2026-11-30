@@ -31,3 +31,13 @@ fun formatMoney(value: Double, code: String, locale: Locale = Locale.getDefault(
         isGroupingUsed = true
     }.format(value)
 }
+
+/** A per-unit price as entered: cash digits at least, up to six decimals so 0.0148 is not shown as 0.015. */
+fun formatUnitPrice(value: Double, code: String, locale: Locale = Locale.getDefault()): String {
+    if (!value.isFinite()) return "—"
+    return NumberFormat.getNumberInstance(locale).apply {
+        minimumFractionDigits = fractionDigits(code)
+        maximumFractionDigits = maxOf(6, fractionDigits(code))
+        isGroupingUsed = true
+    }.format(value)
+}

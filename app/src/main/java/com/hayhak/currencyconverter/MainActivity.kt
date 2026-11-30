@@ -15,7 +15,13 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
+import com.hayhak.currencyconverter.util.ReviewPrompter
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import com.hayhak.currencyconverter.ui.navigation.CurrencyNavGraph
 import com.hayhak.currencyconverter.ui.theme.CurrencyConverterTheme
 import com.hayhak.currencyconverter.ui.theme.ThemeViewModel
@@ -32,6 +38,14 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         launchExtras = LaunchExtras.from(intent)
         addOnNewIntentListener { launchExtras = LaunchExtras.from(it) }
+
+        ReviewPrompter.recordUse(this)
+        lifecycleScope.launch {
+            // Ask only after the user has spent a while in the app, never right at launch.
+            delay(REVIEW_DELAY_MS)
+            lifecycle.currentStateFlow.first { it.isAtLeast(Lifecycle.State.RESUMED) }
+            ReviewPrompter.maybeAsk(this@MainActivity)
+        }
 
         setContent {
             val themeMode by themeViewModel.themeMode.collectAsStateWithLifecycle()
@@ -86,5 +100,6 @@ class MainActivity : AppCompatActivity() {
         const val NAV_ALERTS = "alerts"
         const val NAV_CONVERTER = "converter"
         const val NAV_METALS = "metals"
+        private const val REVIEW_DELAY_MS = 30_000L
     }
 }

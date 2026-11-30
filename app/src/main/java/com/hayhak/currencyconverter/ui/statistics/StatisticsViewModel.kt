@@ -6,6 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.hayhak.currencyconverter.R
 import com.hayhak.currencyconverter.domain.model.BASE_CURRENCY
 import com.hayhak.currencyconverter.domain.model.SUPPORTED_CURRENCIES
+import com.hayhak.currencyconverter.domain.model.previousDayCutoff
 import com.hayhak.currencyconverter.domain.model.quotePerUnit
 import com.hayhak.currencyconverter.domain.repository.ExchangeRateRepository
 import com.hayhak.currencyconverter.domain.repository.UserPreferencesRepository
@@ -16,6 +17,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.text.SimpleDateFormat
@@ -41,8 +43,10 @@ class StatisticsViewModel @Inject constructor(
     // Bumped after the recent history has been stored so the change column is recomputed.
     private val historyLoaded = MutableStateFlow(0)
 
+    // No fallback to defaults when the user removed everything: the X on a default card would then
+    // add that code instead of removing it, so the card looked impossible to delete.
     private fun trackedCodes(favorites: Set<String>, quote: String) =
-        favorites.ifEmpty { defaultCodes.toSet() }.filter { it != quote }
+        favorites.filter { it != quote }
     private val dateFmt get() = SimpleDateFormat("dd MMMM yyyy, EEEE", Locale.getDefault())
 
     init {
@@ -60,7 +64,7 @@ class StatisticsViewModel @Inject constructor(
                     return@collect
                 }
 
-                val cutoff = System.currentTimeMillis() - TimeUnit.HOURS.toMillis(20)
+                val cutoff = previousDayCutoff(todayExchangeRate.timestamp)
                 val yesterdayRates = repository.getRatesBefore(BASE_CURRENCY, cutoff)?.rates
 
                 val codes = trackedCodes(favorites, quote)
@@ -90,6 +94,7 @@ class StatisticsViewModel @Inject constructor(
                         quoteCode = quote,
                         date = dateFmt.format(Date()),
                         favorites = favorites,
+                        availableCodes = todayRates.keys + BASE_CURRENCY,
                         isLoading = false,
                         hasYesterdayData = yesterdayRates != null,
                         error = null
@@ -118,6 +123,15 @@ class StatisticsViewModel @Inject constructor(
     fun toggleCurrency(code: String) {
         viewModelScope.launch {
             userPrefs.toggleFavorite(code)
+        }
+    }
+
+    /** Applies the dialog's selection in one go; only the codes that changed are toggled. */
+    fun saveCurrencies(selected: Set<String>) {
+        viewModelScope.launch {
+            val current = userPrefs.favorites.first()
+            (current - selected).forEach { userPrefs.toggleFavorite(it) }
+            (selected - current).forEach { userPrefs.toggleFavorite(it) }
         }
     }
 

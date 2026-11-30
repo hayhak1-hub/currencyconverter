@@ -137,10 +137,6 @@
     <string name="settings_help_desc">ऐप का उपयोग कैसे करें</string>
     <string name="settings_rate_us">हमें रेटिंग दें</string>
     <string name="settings_rate_us_desc">Google Play पर अपनी राय साझा करें</string>
-    <string name="rate_prompt_title">हमें रेटिंग दें</string>
-    <string name="rate_prompt_message">अगर आपको Currency Converter पसंद है, तो Google Play पर एक छोटी रेटिंग बहुत मदद करती है।</string>
-    <string name="rate_prompt_ok">ठीक है</string>
-    <string name="rate_prompt_later">बाद में</string>
     <string name="settings_feedback">हमसे संपर्क करें</string>
     <string name="settings_feedback_desc">ईमेल से सुझाव, समस्याएँ या अनुरोध भेजें</string>
     <string name="settings_feedback_subject">मुद्रा परिवर्तक फ़ीडबैक (%1$s)</string>
@@ -175,6 +171,7 @@
     <string name="converter_copied">नतीजा क्लिपबोर्ड पर कॉपी हो गया</string>
     <string name="history_custom_range">कस्टम</string>
     <string name="stats_add_currency">मुद्रा जोड़ें</string>
+    <string name="stats_empty">कोई मुद्रा नहीं चुनी गई। चुनने के लिए «मुद्रा जोड़ें» पर टैप करें।</string>
     <string name="stats_select_currencies">मुद्राएँ चुनें</string>
     <string name="converter_as_of">%1$s तक</string>
     <string name="converter_pick_date">पुरानी तारीख</string>

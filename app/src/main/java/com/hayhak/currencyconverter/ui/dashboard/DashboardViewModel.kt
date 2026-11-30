@@ -140,7 +140,7 @@ class DashboardViewModel @Inject constructor(
                     _uiState.update { it.copy(isLoading = false) }
                     return@collect
                 }
-                val cutoff = System.currentTimeMillis() - java.util.concurrent.TimeUnit.HOURS.toMillis(20)
+                val cutoff = com.hayhak.currencyconverter.domain.model.previousDayCutoff(exchangeRate.timestamp)
                 val yesterday = repository.getRatesBefore(base, cutoff)?.rates ?: emptyMap()
 
                 val rows = SUPPORTED_CURRENCIES

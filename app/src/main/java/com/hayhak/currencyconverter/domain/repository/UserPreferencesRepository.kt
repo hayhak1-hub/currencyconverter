@@ -3,7 +3,6 @@ package com.hayhak.currencyconverter.domain.repository
 import com.hayhak.currencyconverter.domain.model.AppBackup
 import com.hayhak.currencyconverter.domain.model.QuietHours
 import com.hayhak.currencyconverter.domain.model.RateAlarm
-import com.hayhak.currencyconverter.domain.model.RatePromptState
 import kotlinx.coroutines.flow.Flow
 
 interface UserPreferencesRepository {
@@ -44,9 +43,4 @@ interface UserPreferencesRepository {
     suspend fun removePair(from: String, to: String)
     suspend fun setMorningDigest(enabled: Boolean)
     suspend fun setAnalyticsEnabled(enabled: Boolean)
-
-    suspend fun ensureRatePromptFirstSeen()
-    suspend fun ratePromptState(): RatePromptState
-    suspend fun markRatePromptShown(now: Long)
-    suspend fun markRatePromptAccepted()
 }

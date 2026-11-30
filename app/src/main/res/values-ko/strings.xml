@@ -136,10 +136,6 @@
     <string name="settings_help_desc">앱 사용 방법</string>
     <string name="settings_rate_us">평가하기</string>
     <string name="settings_rate_us_desc">Google Play에 의견을 남겨 주세요</string>
-    <string name="rate_prompt_title">평가하기</string>
-    <string name="rate_prompt_message">Currency Converter가 마음에 드신다면 Google Play에서 짧은 평가가 큰 도움이 됩니다.</string>
-    <string name="rate_prompt_ok">확인</string>
-    <string name="rate_prompt_later">나중에</string>
     <string name="settings_feedback">문의하기</string>
     <string name="settings_feedback_desc">아이디어, 문제, 요청을 이메일로 보내 주세요</string>
     <string name="settings_feedback_subject">환율 변환기 의견 (%1$s)</string>
@@ -174,6 +170,7 @@
     <string name="converter_copied">결과를 클립보드에 복사했습니다</string>
     <string name="history_custom_range">사용자 지정</string>
     <string name="stats_add_currency">통화 추가</string>
+    <string name="stats_empty">선택한 통화가 없습니다. \'통화 추가\'를 눌러 선택하세요.</string>
     <string name="stats_select_currencies">통화 선택</string>
     <string name="converter_as_of">%1$s 기준</string>
     <string name="converter_pick_date">과거 날짜</string>

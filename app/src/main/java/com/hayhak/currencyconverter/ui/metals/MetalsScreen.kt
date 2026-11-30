@@ -40,12 +40,11 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.hayhak.currencyconverter.R
+import com.hayhak.currencyconverter.util.formatMoney
 import com.hayhak.currencyconverter.domain.model.SUPPORTED_CURRENCIES
 import com.hayhak.currencyconverter.domain.model.getFlagEmoji
 import com.hayhak.currencyconverter.ui.components.CurrencySelector
 import com.hayhak.currencyconverter.util.currencyName
-import java.text.NumberFormat
-import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -144,7 +143,7 @@ fun MetalsScreen(viewModel: MetalsViewModel = hiltViewModel(), isWide: Boolean =
                                     )
                                 }
                                 Text(
-                                    (quantity?.let { q -> (metal.rate * q / (if (grams) GRAMS_PER_TROY_OUNCE else 1.0)).takeIf { it.isFinite() } }?.let(::formatMetal) ?: "—") + " ${state.quote}",
+                                    (quantity?.let { q -> (metal.rate * q / (if (grams) GRAMS_PER_TROY_OUNCE else 1.0)).takeIf { it.isFinite() } }?.let { formatMoney(it, state.quote) } ?: "—") + " ${state.quote}",
                                     style = MaterialTheme.typography.titleMedium,
                                     fontWeight = FontWeight.Medium,
                                     color = MaterialTheme.colorScheme.primary
@@ -166,8 +165,3 @@ fun MetalsScreen(viewModel: MetalsViewModel = hiltViewModel(), isWide: Boolean =
         }
     }
 }
-
-private fun formatMetal(v: Double): String = NumberFormat.getNumberInstance(Locale.getDefault()).apply {
-    minimumFractionDigits = 4
-    maximumFractionDigits = 4
-}.format(v)

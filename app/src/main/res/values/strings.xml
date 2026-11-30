@@ -92,10 +92,6 @@
     <string name="settings_help_desc">How to use the app</string>
     <string name="settings_rate_us">Rate us</string>
     <string name="settings_rate_us_desc">Share your feedback on Google Play</string>
-    <string name="rate_prompt_title">Rate us</string>
-    <string name="rate_prompt_message">If you like Currency Converter, a quick rating on Google Play helps a lot.</string>
-    <string name="rate_prompt_ok">OK</string>
-    <string name="rate_prompt_later">Later</string>
     <string name="settings_feedback">Contact us</string>
     <string name="settings_feedback_desc">Send ideas, issues, or requests by email</string>
     <string name="settings_feedback_email" translatable="false">thunderbascraft@gmail.com</string>
@@ -185,6 +181,7 @@
     <string name="converter_copied" tools:ignore="MissingTranslation">Result copied to clipboard</string>
     <string name="history_custom_range" tools:ignore="MissingTranslation">Custom</string>
     <string name="stats_add_currency" tools:ignore="MissingTranslation">Add currency</string>
+    <string name="stats_empty" tools:ignore="MissingTranslation">No currencies selected. Tap Add currency to choose some.</string>
     <string name="stats_select_currencies" tools:ignore="MissingTranslation">Select currencies</string>
     <string name="converter_as_of">As of %1$s</string>
     <string name="converter_pick_date">Historical date</string>

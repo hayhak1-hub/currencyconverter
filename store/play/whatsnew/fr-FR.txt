@@ -1,7 +1,4 @@
-• Portefeuille avec gains/pertes et budgets de voyage
-• Contrôle des coûts cachés du change et tuile Réglages rapides
-• Historique : position du cours du jour, SMA 50/200, export CSV
-• Alertes en %, heures calmes et historique ; saisie vocale
-• Conversion à date passée, paires enregistrées, résumé matinal, cours croisés
-• Or selon la pureté, tendances du widget, sauvegarde et restauration
-• Les statistiques d'utilisation anonymes sont désormais facultatives (désactivées par défaut)
+• La variation du jour est désormais correcte toute la journée (0 % le soir) : Statistiques, Cours, widget et alertes
+• Statistiques : choisissez les devises avec Enregistrer et Annuler ; la suppression fonctionne toujours
+• Notez l’application directement via Google Play, sans rappels répétés
+• Prix des métaux et prix unitaires du portefeuille plus lisibles

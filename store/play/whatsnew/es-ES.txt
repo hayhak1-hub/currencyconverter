@@ -1,7 +1,4 @@
-• Cartera con ganancias/pérdidas y presupuestos de viaje
-• Control de costes ocultos del cambio y icono de Ajustes rápidos
-• Historial: posición del tipo de hoy, SMA 50/200, exportación CSV
-• Alertas con cambio porcentual, horas de silencio e historial; entrada por voz
-• Conversión a fecha pasada, pares guardados, resumen matinal, tipos cruzados
-• Oro por pureza, tendencias en el widget, copia y restauración
-• Las estadísticas de uso anónimas ahora son opcionales (desactivadas por defecto)
+• El cambio diario ya es correcto todo el día (por la noche mostraba 0 %) en Estadísticas, Tipos, el widget y las alertas
+• Estadísticas: elige divisas con Guardar y Cancelar; eliminar una divisa siempre funciona
+• Valora la app dentro de ella con Google Play, sin avisos repetidos
+• Precios de metales y precios unitarios de la cartera más claros

@@ -137,10 +137,6 @@
     <string name="settings_help_desc">ایپ کیسے استعمال کریں</string>
     <string name="settings_rate_us">ہمیں ریٹنگ دیں</string>
     <string name="settings_rate_us_desc">Google Play پر اپنی رائے شیئر کریں</string>
-    <string name="rate_prompt_title">ہمیں ریٹنگ دیں</string>
-    <string name="rate_prompt_message">اگر آپ کو Currency Converter پسند ہے تو Google Play پر ایک مختصر ریٹنگ بہت مددگار ہے۔</string>
-    <string name="rate_prompt_ok">ٹھیک ہے</string>
-    <string name="rate_prompt_later">بعد میں</string>
     <string name="settings_feedback">ہم سے رابطہ کریں</string>
     <string name="settings_feedback_desc">ای میل کے ذریعے آئیڈیاز، مسائل یا درخواستیں بھیجیں</string>
     <string name="settings_feedback_subject">کرنسی کنورٹر فیڈ بیک (%1$s)</string>
@@ -175,6 +171,7 @@
     <string name="converter_copied">نتیجہ کلپ بورڈ پر کاپی ہو گیا</string>
     <string name="history_custom_range">حسبِ ضرورت</string>
     <string name="stats_add_currency">کرنسی شامل کریں</string>
+    <string name="stats_empty">کوئی کرنسی منتخب نہیں۔ منتخب کرنے کے لیے «کرنسی شامل کریں» دبائیں۔</string>
     <string name="stats_select_currencies">کرنسیاں منتخب کریں</string>
     <string name="converter_as_of">%1$s تک</string>
     <string name="converter_pick_date">پرانی تاریخ</string>

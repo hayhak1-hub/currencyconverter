@@ -95,8 +95,6 @@ import com.hayhak.currencyconverter.ui.history.HistoryScreen
 import com.hayhak.currencyconverter.ui.metals.MetalsScreen
 import com.hayhak.currencyconverter.ui.portfolio.PortfolioScreen
 import com.hayhak.currencyconverter.ui.trips.TripsScreen
-import com.hayhak.currencyconverter.ui.components.RatePromptDialog
-import com.hayhak.currencyconverter.ui.rate.RatePromptViewModel
 import com.hayhak.currencyconverter.ui.settings.HelpScreen
 import com.hayhak.currencyconverter.ui.settings.PrivacyPolicyScreen
 import com.hayhak.currencyconverter.ui.settings.SettingsScreen
@@ -141,8 +139,6 @@ fun CurrencyNavGraph(
     launchExtras: MainActivity.LaunchExtras? = null,
     onLaunchConsumed: () -> Unit = {}
 ) {
-    val ratePromptViewModel: RatePromptViewModel = hiltViewModel()
-    val showRatePrompt by ratePromptViewModel.showPrompt.collectAsStateWithLifecycle()
     val navController = rememberNavController()
     val navBackStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = navBackStackEntry?.destination
@@ -455,11 +451,5 @@ fun CurrencyNavGraph(
             }
         }
     }
-        if (showRatePrompt) {
-            RatePromptDialog(
-                onOk = ratePromptViewModel::onOk,
-                onLater = ratePromptViewModel::onLater
-            )
-        }
     }
 }

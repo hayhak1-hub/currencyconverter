@@ -141,10 +141,6 @@
     <string name="settings_help_desc">كيفية استخدام التطبيق</string>
     <string name="settings_rate_us">قيّمنا</string>
     <string name="settings_rate_us_desc">شارك رأيك في Google Play</string>
-    <string name="rate_prompt_title">قيّمنا</string>
-    <string name="rate_prompt_message">إذا أعجبك Currency Converter، فتقييم سريع على Google Play يساعدنا كثيرًا.</string>
-    <string name="rate_prompt_ok">حسنًا</string>
-    <string name="rate_prompt_later">لاحقًا</string>
     <string name="settings_feedback">اتصل بنا</string>
     <string name="settings_feedback_desc">أرسل أفكارك أو مشكلاتك أو طلباتك بالبريد الإلكتروني</string>
     <string name="settings_feedback_subject">ملاحظات على محول العملات (%1$s)</string>
@@ -179,6 +175,7 @@
     <string name="converter_copied">تم نسخ النتيجة إلى الحافظة</string>
     <string name="history_custom_range">مخصص</string>
     <string name="stats_add_currency">إضافة عملة</string>
+    <string name="stats_empty">لم يتم اختيار أي عملة. اضغط على «إضافة عملة» لاختيار عملات.</string>
     <string name="stats_select_currencies">اختيار العملات</string>
     <string name="converter_as_of">بتاريخ %1$s</string>
     <string name="converter_pick_date">تاريخ سابق</string>

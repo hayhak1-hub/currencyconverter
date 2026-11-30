@@ -118,6 +118,17 @@ fun StatisticsScreen(
                     }
                 }
 
+                if (state.stats.isEmpty()) {
+                    item(span = { GridItemSpan(maxLineSpan) }) {
+                        Text(
+                            stringResource(R.string.stats_empty),
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f),
+                            modifier = Modifier.padding(vertical = 32.dp)
+                        )
+                    }
+                }
+
                 // ── Döviz kartları ────────────────────────────────────
                 items(state.stats, key = { it.code }) { stat ->
                     StatCard(
@@ -144,9 +155,13 @@ fun StatisticsScreen(
         if (showAddDialog) {
             SelectCurrenciesDialog(
                 favorites = state.favorites,
+                availableCodes = state.availableCodes,
                 quoteCode = state.quoteCode,
                 onDismiss = { showAddDialog = false },
-                onToggle = viewModel::toggleCurrency
+                onSave = { selected ->
+                    viewModel.saveCurrencies(selected)
+                    showAddDialog = false
+                }
             )
         }
     }
@@ -277,23 +292,32 @@ private fun StatCard(
 @Composable
 private fun SelectCurrenciesDialog(
     favorites: Set<String>,
+    availableCodes: Set<String>,
     quoteCode: String,
     onDismiss: () -> Unit,
-    onToggle: (String) -> Unit
+    onSave: (Set<String>) -> Unit
 ) {
     var query by remember { mutableStateOf("") }
+    // Changes stay local until Save, so Cancel or a tap outside leaves the list untouched.
+    var selected by remember { mutableStateOf(favorites) }
     val context = LocalContext.current
 
-    val filtered = remember(query) {
+    val filtered = remember(query, availableCodes) {
         val q = query.trim()
         SUPPORTED_CURRENCIES
             .filter { it.code != quoteCode }
+            .filter { availableCodes.isEmpty() || it.code in availableCodes }
             .filter {
                 q.isBlank() ||
                 it.code.contains(q, ignoreCase = true) ||
                 it.name.contains(q, ignoreCase = true) ||
                 context.currencyName(it.code).contains(q, ignoreCase = true)
             }
+            // Already tracked currencies first, so they are easy to find and remove.
+            .sortedBy { it.code !in favorites }
+    }
+    fun toggle(code: String) {
+        selected = if (code in selected) selected - code else selected + code
     }
 
     Dialog(onDismissRequest = onDismiss) {
@@ -328,7 +352,7 @@ private fun SelectCurrenciesDialog(
 
                 LazyColumn(modifier = Modifier.weight(1f)) {
                     items(filtered, key = { it.code }) { info ->
-                        val isSelected = info.code in favorites
+                        val isSelected = info.code in selected
                         ListItem(
                             headlineContent = { Text(info.code, fontWeight = FontWeight.Bold) },
                             supportingContent = { Text(context.currencyName(info.code)) },
@@ -336,12 +360,24 @@ private fun SelectCurrenciesDialog(
                             trailingContent = {
                                 Checkbox(
                                     checked = isSelected,
-                                    onCheckedChange = { onToggle(info.code) }
+                                    onCheckedChange = { toggle(info.code) }
                                 )
                             },
-                            modifier = Modifier.clickable { onToggle(info.code) }
+                            modifier = Modifier.clickable { toggle(info.code) }
                         )
                     }
+                }
+
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
+                    horizontalArrangement = Arrangement.End
+                ) {
+                    TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) }
+                    Spacer(Modifier.width(8.dp))
+                    Button(
+                        onClick = { onSave(selected) },
+                        enabled = selected != favorites
+                    ) { Text(stringResource(R.string.portfolio_save)) }
                 }
             }
         }

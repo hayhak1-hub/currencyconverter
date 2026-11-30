@@ -1,7 +1,4 @@
-• Portfolio mit Gewinn/Verlust und Reisebudgets
-• Prüfung versteckter Kosten bei Wechselangeboten und Schnelleinstellungs-Kachel
-• Verlauf: Stand des heutigen Kurses, SMA 50/200, CSV-Export
-• Alarme mit prozentualer Änderung, Ruhezeiten und Verlauf; Spracheingabe
-• Umrechnung zu früherem Datum, gespeicherte Paare, Morgenübersicht, Gewinner/Verlierer, Kreuzkurse
-• Gold nach Reinheit, Widget-Trends, Sichern und Wiederherstellen
-• Anonyme Nutzungsstatistik ist jetzt optional (standardmäßig aus)
+• Die Tagesänderung stimmt jetzt den ganzen Tag (abends wurde 0 % angezeigt) – in Statistik, Kursen, Widget und Alarmen
+• Statistik: Währungen mit Speichern und Abbrechen auswählen; Entfernen funktioniert immer
+• App direkt in der App über Google Play bewerten, ohne wiederholte Hinweise
+• Übersichtlichere Metallpreise und Stückpreise im Portfolio

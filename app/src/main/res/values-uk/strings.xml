@@ -139,10 +139,6 @@
     <string name="settings_help_desc">Як користуватися застосунком</string>
     <string name="settings_rate_us">Оцініть нас</string>
     <string name="settings_rate_us_desc">Поділіться відгуком у Google Play</string>
-    <string name="rate_prompt_title">Оцініть нас</string>
-    <string name="rate_prompt_message">Якщо вам подобається Currency Converter, коротка оцінка в Google Play дуже допоможе.</string>
-    <string name="rate_prompt_ok">ОК</string>
-    <string name="rate_prompt_later">Пізніше</string>
     <string name="settings_feedback">Зв’язатися з нами</string>
     <string name="settings_feedback_desc">Надсилайте ідеї, повідомлення про помилки або побажання електронною поштою</string>
     <string name="settings_feedback_subject">Відгук про «Конвертер валют» (%1$s)</string>
@@ -177,6 +173,7 @@
     <string name="converter_copied">Результат скопійовано в буфер обміну</string>
     <string name="history_custom_range">Свій період</string>
     <string name="stats_add_currency">Додати валюту</string>
+    <string name="stats_empty">Валюти не вибрано. Натисніть «Додати валюту», щоб вибрати.</string>
     <string name="stats_select_currencies">Вибір валют</string>
     <string name="converter_as_of">На %1$s</string>
     <string name="converter_pick_date">Минула дата</string>

@@ -7,6 +7,7 @@ import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters
 import com.hayhak.currencyconverter.R
 import com.hayhak.currencyconverter.domain.model.BASE_CURRENCY
+import com.hayhak.currencyconverter.domain.model.previousDayCutoff
 import com.hayhak.currencyconverter.domain.repository.ExchangeRateRepository
 import com.hayhak.currencyconverter.domain.repository.UserPreferencesRepository
 import com.hayhak.currencyconverter.util.NotificationHelper
@@ -52,7 +53,7 @@ class RateSyncWorker @AssistedInject constructor(
                 val rateData = repository.getLatestRates(base).first() ?: continue
                 val previous = repository.getRatesBefore(
                     base,
-                    System.currentTimeMillis() - TimeUnit.HOURS.toMillis(20)
+                    previousDayCutoff(rateData.timestamp)
                 )?.rates
 
                 val baseAlarms = alarms.filter { it.baseCode == base && it.isEnabled }
